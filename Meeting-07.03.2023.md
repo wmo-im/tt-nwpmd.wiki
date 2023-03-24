@@ -1,3 +1,6 @@
+# Date/Time/Location
+Tuesday 7 March 2023, 1200-1400 UTC, MS Teams
+
 # Agenda
 
 * Review of action items [30 min]​
@@ -12,6 +15,27 @@ see ppt of the meeting : [Agenda](https://wmoomm.sharepoint.com/:p:/s/wmocpdb/Ee
 
 # List of participants
 
-| Name | Agency |
-|--|--|
-| | |
+|Name | Agency | Attendance |
+|---|---|---|
+|Mr Sébastien VILLAUME (Chair)|ECMWF|X
+|Mr Thomas COLEMAN|BoM|X
+|Mr Masato FUJIMOTO|JMA|X
+|Mr Arun KUMAR|NOAA|
+|Mr Alexandre LEROUX|MSC|X
+|Ms Yuanyuan LIU|CMA|X
+|Mr Vijay TALLAPRAGADA|NOAA|
+|Mr Radomir ZARIPOV|ROSHYDROMET|X
+|Mr Enrico FUCILE|Secretariat|
+|Ms Anna MILAN|Secretariat|X
+|Mr Haddouch HASSAN|Secretariat|X
+|Mr Yuki HONDA|Secretariat|
+|Ms Eunha LIM|Secretariat|X
+|Mr Yuheng HE|Secretariat|X
+|Ms Sohee PARK|Secretariat|X
+
+# Notes
+
+# Actions
+
+# Next meeting
+Monday 17 April 2023, 1200-1400 UTC, MS Teams
