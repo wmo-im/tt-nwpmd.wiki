@@ -1,12 +1,6 @@
 Welcome to the tt-nwpmd wiki!
 
-# ToR of the team:
+# Meetings of TT-NWPMD
 
-
-
-# Members of the TT:
-
-| Name | Agency |
-|--|--|
-|Dr Sébastien Villaume | ECMWF|
-| todo | todo|
+* [Meeting 07.03.2023](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-07.03.2023)
+* [Kickoff Meeting 24-26.01.2023](https://community.wmo.int/en/meetings/tt-nwpmd-task-team-nwp-products-metadata)
