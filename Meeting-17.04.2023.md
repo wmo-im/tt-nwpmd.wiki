@@ -23,6 +23,7 @@ see ppt of the meeting : [Agenda](https://wmoomm.sharepoint.com/:p:/s/wmocpdb/Ee
 |Mr Sebastian BORCHERT|DWD|X
 |Mr Thomas COLEMAN|BoM|X
 |Mr Masato FUJIMOTO|JMA|X
+|Mr Mark HEDLEY|UKMO|X
 |Mr Arun KUMAR|NOAA|
 |Mr Alexandre LEROUX|MSC|X
 |Ms Yuanyuan LIU|CMA|X
