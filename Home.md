@@ -35,6 +35,7 @@
 
 ## Meetings of TT-NWPMD
 
-* [Meeting 17.04.2023](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-17.04.2023)
-* [Meeting 07.03.2023](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-07.03.2023)
-* [Kickoff Meeting 24-26.01.2023](https://community.wmo.int/en/meetings/tt-nwpmd-task-team-nwp-products-metadata)
+* [Meeting 2023-05-11](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2023-05-11)
+* [Meeting 2023-04-17](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2023-04-17)
+* [Meeting 2023-03-07](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2023-03-07)
+* [Kickoff Meeting 2023-01-24to26](https://community.wmo.int/en/meetings/tt-nwpmd-task-team-nwp-products-metadata)
