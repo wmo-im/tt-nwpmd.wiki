@@ -9,17 +9,20 @@
 
 ## Membership
 
-|Name | Agency | GitHub handle |
-|---|---|---|
-|Mr Sébastien VILLAUME (Chair)|ECMWF|[@sebvi](https://github.com/sebvi)
-|Mr Sebastian BORCHERT|DWD|[@SebastianB2](https://github.com/SebastianB2)
-|Mr Thomas COLEMAN|BoM|[@ThomasColemanBoM](https://github.com/ThomasColemanBoM)
-|Mr Masato FUJIMOTO|JMA|[@masato-f29](https://github.com/masato-f29)
-|Mr Arun KUMAR|NOAA|(TBD)
-|Mr Alexandre LEROUX|MSC|[@alexandreleroux](https://github.com/alexandreleroux)
-|Ms Yuanyuan LIU|CMA|[@Yuanyuanliu2023](https://github.com/Yuanyuanliu2023)
-|Mr Vijay TALLAPRAGADA|NOAA|[@VijayTallapragada-NOAA](https://github.com/VijayTallapragada-NOAA)
-|Mr Radomir ZARIPOV|ROSHYDROMET|[@ZaripovRadomir](https://github.com/ZaripovRadomir)
+|Name | Agency | GitHub handle | Subgroup |
+|---|---|---|---|
+|Mr Sébastien VILLAUME (Chair)|ECMWF|[@sebvi](https://github.com/sebvi)|o|
+|Mr Sebastian BORCHERT|DWD|[@SebastianB2](https://github.com/SebastianB2)|o|
+|Mr Thomas COLEMAN|BoM|[@ThomasColemanBoM](https://github.com/ThomasColemanBoM)||
+|Mr Takumu EGAWA|JMA|||
+|Mr Arun KUMAR|NOAA|(TBD)||
+|Mr Alexandre LEROUX|MSC|[@alexandreleroux](https://github.com/alexandreleroux)|o|
+|Ms Yuanyuan LIU|CMA|[@Yuanyuanliu2023](https://github.com/Yuanyuanliu2023)||
+|Mr Vijay TALLAPRAGADA|NOAA|[@VijayTallapragada-NOAA](https://github.com/VijayTallapragada-NOAA)||
+|Mr Radomir ZARIPOV|ROSHYDROMET|[@ZaripovRadomir](https://github.com/ZaripovRadomir)||
+|Ms Francesca Eggleton|UKMO||o|
+|previous members||||
+|Mr Masato FUJIMOTO|JMA|[@masato-f29](https://github.com/masato-f29)||
 
 ## WMO Secretariat
 
