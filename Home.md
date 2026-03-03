@@ -21,7 +21,7 @@
 |Mr Vijay TALLAPRAGADA|NOAA|[@VijayTallapragada-NOAA](https://github.com/VijayTallapragada-NOAA)||
 |Mr Radomir ZARIPOV|ROSHYDROMET|[@ZaripovRadomir](https://github.com/ZaripovRadomir)||
 |Ms Francesca Eggleton|UKMO||o|
-|previous members||||
+|Previous members||||
 |Mr Masato FUJIMOTO|JMA|[@masato-f29](https://github.com/masato-f29)||
 
 ## WMO Secretariat
