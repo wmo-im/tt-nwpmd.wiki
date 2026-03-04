@@ -28,12 +28,15 @@
 
 |Name |GitHub handle |
 |---|---|
-|Mr Enrico FUCILE|[@efucile](https://github.com/efucile)
-|Ms Anna MILAN|[@amilan17](https://github.com/amilan17)
-|Mr Hassan HADDOUCH|[@hhaddouch](https://github.com/hhaddouch)
 |Mr Yuki HONDA|[@yhonda21](https://github.com/yhonda21)
 |Ms Eunha LIM|[@EunhaLIM](https://github.com/EunhaLIM)
 |Ms Sohee PARK|[@spark-wmo](https://github.com/spark-wmo)
+|Mr Enrico FUCILE|[@efucile](https://github.com/efucile)
+|Mr Hassan HADDOUCH|[@hhaddouch](https://github.com/hhaddouch)
+|Ms Anna MILAN|[@amilan17](https://github.com/amilan17)
+
+## Meetings of TT-NWPMD subgroup
+* [Meeting 2026-02-12])(https:github.com/wmo-imt/tt-nwpmd/wiki/Meeting-sg-2026-02-12)
 
 ## Meetings of TT-NWPMD
 * [Meeting 2023-11-06](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2023-11-06)
