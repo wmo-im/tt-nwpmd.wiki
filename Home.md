@@ -39,6 +39,7 @@
 * [Meeting 2026-04-20](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-sg-2026-04-20)
 * [Meeting 2026-03-25](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-sg-2026-03-25)
 * [Meeting 2026-02-12](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-sg-2026-02-12)
+* [Meeting 2026-01-22](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-sg-2026-01-22)
 
 ## Meetings of TT-NWPMD
 * [Meeting 2023-11-06](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2023-11-06)
