@@ -36,7 +36,7 @@
 |Ms Anna MILAN|[@amilan17](https://github.com/amilan17)
 
 ## Meetings of TT-NWPMD (2026 May - )
-* [TT-NWPMD-18 2026-05-15] (https:github.com/wmo-im/tt-nwpmd/wiki/Meeting-2026-05-15)
+* [TT-NWPMD-18 2026-05-15] (https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2026-05-15)
 
 ## Meetings of TT-NWPMD subgroup (2025 - 2026 Apl)
 * [Meeting 2026-04-20](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-sg-2026-04-20)
