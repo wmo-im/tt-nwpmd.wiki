@@ -54,3 +54,6 @@
 * [Meeting 2023-04-17](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2023-04-17)
 * [Meeting 2023-03-07](https://github.com/wmo-im/tt-nwpmd/wiki/Meeting-2023-03-07)
 * [Kickoff Meeting 2023-01-24to26](https://community.wmo.int/en/meetings/tt-nwpmd-task-team-nwp-products-metadata)
+
+## Draft Technical Guidelines
+* [Guidelines on NWP Metadata](https://github.com/wmo-im/tt-nwpmd/wiki/Guidelines_on_NWP_Metadata)
